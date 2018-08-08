@@ -1,6 +1,4 @@
-1. https://gdpr-info.eu/art-13-gdpr/
-
-Most of required information can be provided in Terms and Privacy Policy. But, controller needs to receive subjects consent. Element can be a simple checkbox. For more complex scenarios checkbox can trigger modal with more granular settings, like a types of processing and ability to give consent only for specific processing types. Level of granularity is a topic to discuss - it may be possible for Subject to choose what data piece to process, how to process this data piece, what processors allowed to process. But, for the alpha version it is better to implement very basic scenario.
+1. https://gdpr-info.eu/art-13-gdpr/ Most of required information can be provided in Terms and Privacy Policy. But, controller needs to receive subjects consent. Element can be a simple checkbox. For more complex scenarios checkbox can trigger modal with more granular settings, like a types of processing and ability to give consent only for specific processing types. Level of granularity is a topic to discuss - it may be possible for Subject to choose what data piece to process, how to process this data piece, what processors allowed to process. But, for the alpha version it is better to implement very basic scenario.
 
 2. https://gdpr-info.eu/art-15-gdpr/ It is mostly recall of the article 13 o most of this can be covered by Terms and Privacy Policy. Don't really think it is necessary to have any SDK element for this.
 
