@@ -4,7 +4,7 @@ lib
 ├─ js-sdk
 ├─ element-sdk
 └─ admin
-tools
+tool
 ├─ quorum
 ├─ docker
 demo
