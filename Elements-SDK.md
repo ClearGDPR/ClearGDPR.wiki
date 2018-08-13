@@ -2,7 +2,7 @@
 
 2. https://gdpr-info.eu/art-15-gdpr/ It is mostly recall of the article 13 o most of this can be covered by Terms and Privacy Policy. Don't really think it is necessary to have any SDK element for this.
 
-3. https://gdpr-info.eu/art-16-gdpr/
+3. https://gdpr-info.eu/art-16-gdpr/ Declare data attributes and their types in the config file, use this config from Controller API. Provide API endpoint to get this configuration. SDK Element should accept current data and render form using configuration received from server.
 
 4. https://gdpr-info.eu/art-17-gdpr/ Can be as simple as button which triggers confirmation modal. Is already implemented in Element SDK. Probably it makes sense to allow some level of granularity, so Subject can choose what data he/she wants to be erased. But, for the alpha version it is better to make it as easy as possible - erase all data.
 
